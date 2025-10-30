@@ -30,8 +30,9 @@ Este projeto foi desenhado para demonstrar a aplicação prática dos pilares de
 
 1.  **Clone o repositório:** `git clone [COLOQUE SEU LINK DO REPOSITÓRIO AQUI]`
 2.  **Compile:** Navegue até a pasta `src/` e compile todos os arquivos: `javac *.java`
-3.  **Execute:** Rode o arquivo principal: `java CaixaApp`
+3.  **Compile:** (Atenção: Garanta que o terminal esteja na pasta src) Use o curinga para compilar todas as classes de uma vez: javac *.java
 
 ---
 
 **Lembre-se de clicar em "Commit changes" no final da página de edição do GitHub para salvar.** Seu portfólio estará finalizado!
+
